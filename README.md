@@ -177,6 +177,7 @@ Flagged files are **rejected and not published**. Test-data identifiers like `@f
 | 2026-12-01 | teammate | Collect payment fixes, and design/grid-filters merged | [`teammate/2026-12-01-collect-payment-grid-filters/`](teammate/2026-12-01-collect-payment-grid-filters/) |
 | 2026-12-01 | teammate | follow-up rules | [`teammate/2026-12-01-follow-up-rules/`](teammate/2026-12-01-follow-up-rules/) |
 | 2026-12-01 | teammate | BUILD review 2, Medium and Low items | [`teammate/2026-12-01-review-2-medium/`](teammate/2026-12-01-review-2-medium/) |
+| 2026-12-01 | teammate | Batch 2: DESIGN v2 merges, busy fix, follow-up decisions, M1, fresh-DB migrations, missing tests | [`teammate/2026-12-01-batch-2/`](teammate/2026-12-01-batch-2/) |
 
 ---
 
