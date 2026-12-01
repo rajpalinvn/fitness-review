@@ -139,6 +139,44 @@ Flagged files are **rejected and not published**. Test-data identifiers like `@f
 | 2026-11-21 | build | Profile parity: tabs, timeline, composer | [`build/2026-11-21-profile-parity/`](build/2026-11-21-profile-parity/) |
 | 2026-11-21 | build | Stage 6: Book trial — membership trials (incl. CreateTrials.sql) | [`build/2026-11-21-stage-6-trials/`](build/2026-11-21-stage-6-trials/) |
 | 2026-11-24 | build | Code review 2: integration 8fd54d1 (H1–H4, M1–M13, L1–L10) | [`build/2026-11-24-review-2/`](build/2026-11-24-review-2/) |
+| 2026-11-23 | design | Audit batch 7 · DataTable | [`design/2026-11-23-data-table/`](design/2026-11-23-data-table/) |
+| 2026-11-23 | design | D1 · Form drawer widths | [`design/2026-11-23-drawer-widths/`](design/2026-11-23-drawer-widths/) |
+| 2026-11-23 | design | Audit batch 5 · One Field component | [`design/2026-11-23-field/`](design/2026-11-23-field/) |
+| 2026-11-23 | design | Audit batch 6 · PageHead and FilterBar | [`design/2026-11-23-page-head-filters/`](design/2026-11-23-page-head-filters/) |
+| 2026-11-23 | design | P3 · Staff filters | [`design/2026-11-23-staff-filters/`](design/2026-11-23-staff-filters/) |
+| 2026-11-23 | design | UI inventory: modals, drawers and pickers | [`design/2026-11-23-ui-inventory/`](design/2026-11-23-ui-inventory/) |
+| 2026-11-24 | design | P5 · Ask to own: one branch choice | [`design/2026-11-24-ask-owner-branch/`](design/2026-11-24-ask-owner-branch/) |
+| 2026-11-24 | design | Button sizes: one scale | [`design/2026-11-24-button-scale/`](design/2026-11-24-button-scale/) |
+| 2026-11-24 | design | Demo polish · daily screens at 1280 and 1024 | [`design/2026-11-24-demo-polish/`](design/2026-11-24-demo-polish/) |
+| 2026-11-24 | design | Form layout: Details edit and New lead, plus a locked-field style | [`design/2026-11-24-form-layout/`](design/2026-11-24-form-layout/) |
+| 2026-11-24 | design | Today card grid and the Clients filter box | [`design/2026-11-24-grid-filters/`](design/2026-11-24-grid-filters/) |
+| 2026-11-24 | design | P1 + P2 · Picker rows "Name (SE)" | [`design/2026-11-24-picker-short-role/`](design/2026-11-24-picker-short-role/) |
+| 2026-11-24 | design | Profile left column (lead and client) | [`design/2026-11-24-profile-left/`](design/2026-11-24-profile-left/) |
+| 2026-11-24 | design | Top-bar search polish (Ctrl K) | [`design/2026-11-24-search-polish/`](design/2026-11-24-search-polish/) |
+| 2026-12-01 | design | Button sizes: one scale (v2) | [`design/2026-12-01-button-scale-v2/`](design/2026-12-01-button-scale-v2/) |
+| 2026-12-01 | design | Form layout and locked fields (v2, wired to the edit locks) | [`design/2026-12-01-form-layout-v2/`](design/2026-12-01-form-layout-v2/) |
+| 2026-12-01 | design | Profile left column (v2) | [`design/2026-12-01-profile-left-v2/`](design/2026-12-01-profile-left-v2/) |
+| 2026-11-23 | teammate | design/staff-keys merged | [`teammate/2026-11-23-design-staff-keys/`](teammate/2026-11-23-design-staff-keys/) |
+| 2026-11-23 | teammate | design/staff-picker merged | [`teammate/2026-11-23-design-staff-picker/`](teammate/2026-11-23-design-staff-picker/) |
+| 2026-11-23 | teammate | Home branch rule, 8b / 8d rework | [`teammate/2026-11-23-home-branch-rule/`](teammate/2026-11-23-home-branch-rule/) |
+| 2026-11-23 | teammate | PT "Couple" renamed "Buddy" | [`teammate/2026-11-23-pt-buddy/`](teammate/2026-11-23-pt-buddy/) |
+| 2026-11-23 | teammate | PT trainer change | [`teammate/2026-11-23-pt-trainer-change/`](teammate/2026-11-23-pt-trainer-change/) |
+| 2026-11-23 | teammate | Staff picker roleShort and assign gate | [`teammate/2026-11-23-staff-picker-roles/`](teammate/2026-11-23-staff-picker-roles/) |
+| 2026-11-23 | teammate | Stage 8a search and settings | [`teammate/2026-11-23-stage-8a/`](teammate/2026-11-23-stage-8a/) |
+| 2026-11-23 | teammate | Stage 8b cross-branch actions | [`teammate/2026-11-23-stage-8b/`](teammate/2026-11-23-stage-8b/) |
+| 2026-11-23 | teammate | Stage 8c cross-branch people in my list | [`teammate/2026-11-23-stage-8c/`](teammate/2026-11-23-stage-8c/) |
+| 2026-11-23 | teammate | Stage 8d owner change by request and approval | [`teammate/2026-11-23-stage-8d/`](teammate/2026-11-23-stage-8d/) |
+| 2026-11-23 | teammate | Stage 8e lead move rules | [`teammate/2026-11-23-stage-8e/`](teammate/2026-11-23-stage-8e/) |
+| 2026-11-24 | teammate | DESIGN batch merged | [`teammate/2026-11-24-design-batch/`](teammate/2026-11-24-design-batch/) |
+| 2026-11-24 | teammate | Edit locks, Ctrl K, stage action and the "Another owner's lead" label | [`teammate/2026-11-24-edit-locks/`](teammate/2026-11-24-edit-locks/) |
+| 2026-11-24 | teammate | Filter lists show the role and branches | [`teammate/2026-11-24-filter-staff-labels/`](teammate/2026-11-24-filter-staff-labels/) |
+| 2026-11-24 | teammate | Global search, option roles and 2 DESIGN branches | [`teammate/2026-11-24-global-search/`](teammate/2026-11-24-global-search/) |
+| 2026-11-24 | teammate | Plan (not built): Items, key fob stock, add-ons and Transfer | [`teammate/2026-11-24-plan-items-fob-addons/`](teammate/2026-11-24-plan-items-fob-addons/) |
+| 2026-11-24 | teammate | BUILD review 2 (H1–H4 and decisions), incentives, and client Book PT trial | [`teammate/2026-11-24-review-2/`](teammate/2026-11-24-review-2/) |
+| 2026-11-24 | teammate | Search finds Lost leads and Ex-clients; design/demo-polish merged | [`teammate/2026-11-24-search-lost-exclient/`](teammate/2026-11-24-search-lost-exclient/) |
+| 2026-12-01 | teammate | Collect payment fixes, and design/grid-filters merged | [`teammate/2026-12-01-collect-payment-grid-filters/`](teammate/2026-12-01-collect-payment-grid-filters/) |
+| 2026-12-01 | teammate | follow-up rules | [`teammate/2026-12-01-follow-up-rules/`](teammate/2026-12-01-follow-up-rules/) |
+| 2026-12-01 | teammate | BUILD review 2, Medium and Low items | [`teammate/2026-12-01-review-2-medium/`](teammate/2026-12-01-review-2-medium/) |
 
 ---
 

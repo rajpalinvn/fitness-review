@@ -1,0 +1,245 @@
+{
+  "rm": {
+    "owner": {
+      "step": 1,
+      "branches": [
+        "Golf Course Road",
+        "Sector 31"
+      ],
+      "options": [
+        "Arjun Reddy (Regional Manager) [Golf Course Road, Sector 31]",
+        "Deepak Chaudhary (Club Manager) [Sector 31]",
+        "Neha Kapoor (Sales Executive) [Sector 31]",
+        "Priya Sharma (CEO) [all]",
+        "Rohit Sharma (Sales Executive) [Sector 31]"
+      ]
+    },
+    "assignedTo": {
+      "step": 1,
+      "branches": [
+        "Golf Course Road",
+        "Sector 31"
+      ],
+      "options": [
+        "Arjun Reddy (Regional Manager) [Golf Course Road, Sector 31]",
+        "Deepak Chaudhary (Club Manager) [Sector 31]",
+        "Neha Kapoor (Sales Executive) [Sector 31]",
+        "Priya Sharma (CEO) [all]",
+        "Rohit Sharma (Sales Executive) [Sector 31]"
+      ]
+    },
+    "salesRep": {
+      "step": 1,
+      "branches": [
+        "Golf Course Road",
+        "Sector 31"
+      ],
+      "options": [
+        "Arjun Reddy (Regional Manager) [Golf Course Road, Sector 31]",
+        "Deepak Chaudhary (Club Manager) [Sector 31]",
+        "Neha Kapoor (Sales Executive) [Sector 31]",
+        "Priya Sharma (CEO) [all]",
+        "Rohit Sharma (Sales Executive) [Sector 31]"
+      ]
+    },
+    "trainer": {
+      "step": 1,
+      "branches": [
+        "Golf Course Road",
+        "Sector 31"
+      ],
+      "options": []
+    },
+    "leadBranches": [
+      {
+        "id": 2,
+        "name": "Golf Course Road"
+      },
+      {
+        "id": 1,
+        "name": "Sector 31"
+      }
+    ],
+    "clientsSalesRepsFilter": [
+      {
+        "id": 2,
+        "fullName": "Priya Sharma"
+      }
+    ]
+  },
+  "cm": {
+    "owner": {
+      "step": 0,
+      "branches": [
+        "Sector 31"
+      ],
+      "options": [
+        "Arjun Reddy (Regional Manager) [Golf Course Road, Sector 31]",
+        "Deepak Chaudhary (Club Manager) [Sector 31]",
+        "Neha Kapoor (Sales Executive) [Sector 31]",
+        "Priya Sharma (CEO) [all]",
+        "Rohit Sharma (Sales Executive) [Sector 31]"
+      ]
+    },
+    "assignedTo": {
+      "step": 0,
+      "branches": [
+        "Sector 31"
+      ],
+      "options": [
+        "Arjun Reddy (Regional Manager) [Golf Course Road, Sector 31]",
+        "Deepak Chaudhary (Club Manager) [Sector 31]",
+        "Neha Kapoor (Sales Executive) [Sector 31]",
+        "Priya Sharma (CEO) [all]",
+        "Rohit Sharma (Sales Executive) [Sector 31]"
+      ]
+    },
+    "salesRep": {
+      "step": 0,
+      "branches": [
+        "Sector 31"
+      ],
+      "options": [
+        "Arjun Reddy (Regional Manager) [Golf Course Road, Sector 31]",
+        "Deepak Chaudhary (Club Manager) [Sector 31]",
+        "Neha Kapoor (Sales Executive) [Sector 31]",
+        "Priya Sharma (CEO) [all]",
+        "Rohit Sharma (Sales Executive) [Sector 31]"
+      ]
+    },
+    "trainer": {
+      "step": 0,
+      "branches": [
+        "Sector 31"
+      ],
+      "options": []
+    },
+    "leadBranches": [
+      {
+        "id": 1,
+        "name": "Sector 31"
+      }
+    ],
+    "clientsSalesRepsFilter": [
+      {
+        "id": 2,
+        "fullName": "Priya Sharma"
+      }
+    ]
+  },
+  "se": {
+    "owner": {
+      "step": 0,
+      "branches": [
+        "Sector 31"
+      ],
+      "options": [
+        "Arjun Reddy (Regional Manager) [Golf Course Road, Sector 31]",
+        "Deepak Chaudhary (Club Manager) [Sector 31]",
+        "Neha Kapoor (Sales Executive) [Sector 31]",
+        "Priya Sharma (CEO) [all]",
+        "Rohit Sharma (Sales Executive) [Sector 31]"
+      ]
+    },
+    "assignedTo": {
+      "step": 0,
+      "branches": [
+        "Sector 31"
+      ],
+      "options": [
+        "Arjun Reddy (Regional Manager) [Golf Course Road, Sector 31]",
+        "Deepak Chaudhary (Club Manager) [Sector 31]",
+        "Neha Kapoor (Sales Executive) [Sector 31]",
+        "Priya Sharma (CEO) [all]",
+        "Rohit Sharma (Sales Executive) [Sector 31]"
+      ]
+    },
+    "salesRep": {
+      "step": 0,
+      "branches": [
+        "Sector 31"
+      ],
+      "options": [
+        "Arjun Reddy (Regional Manager) [Golf Course Road, Sector 31]",
+        "Deepak Chaudhary (Club Manager) [Sector 31]",
+        "Neha Kapoor (Sales Executive) [Sector 31]",
+        "Priya Sharma (CEO) [all]",
+        "Rohit Sharma (Sales Executive) [Sector 31]"
+      ]
+    },
+    "trainer": {
+      "step": 0,
+      "branches": [
+        "Sector 31"
+      ],
+      "options": []
+    },
+    "leadBranches": [
+      {
+        "id": 1,
+        "name": "Sector 31"
+      }
+    ],
+    "clientsSalesRepsFilter": [
+      {
+        "id": 2,
+        "fullName": "Priya Sharma"
+      }
+    ]
+  },
+  "mxm": {
+    "owner": {
+      "step": 0,
+      "branches": [
+        "Sector 31"
+      ],
+      "options": [
+        "Arjun Reddy (Regional Manager) [Golf Course Road, Sector 31]",
+        "Deepak Chaudhary (Club Manager) [Sector 31]",
+        "Neha Kapoor (Sales Executive) [Sector 31]",
+        "Priya Sharma (CEO) [all]",
+        "Rohit Sharma (Sales Executive) [Sector 31]"
+      ]
+    },
+    "assignedTo": {
+      "step": 0,
+      "branches": [
+        "Sector 31"
+      ],
+      "options": [
+        "Arjun Reddy (Regional Manager) [Golf Course Road, Sector 31]",
+        "Deepak Chaudhary (Club Manager) [Sector 31]",
+        "Neha Kapoor (Sales Executive) [Sector 31]",
+        "Priya Sharma (CEO) [all]",
+        "Rohit Sharma (Sales Executive) [Sector 31]"
+      ]
+    },
+    "salesRep": {
+      "step": 0,
+      "branches": [
+        "Sector 31"
+      ],
+      "options": [
+        "Arjun Reddy (Regional Manager) [Golf Course Road, Sector 31]",
+        "Deepak Chaudhary (Club Manager) [Sector 31]",
+        "Neha Kapoor (Sales Executive) [Sector 31]",
+        "Priya Sharma (CEO) [all]",
+        "Rohit Sharma (Sales Executive) [Sector 31]"
+      ]
+    },
+    "trainer": {
+      "step": 0,
+      "branches": [
+        "Sector 31"
+      ],
+      "options": []
+    },
+    "leadBranches": "HTTP 403",
+    "clientsSalesRepsFilter": [
+      {
+        "id": 2,
+        "fullName": "Priya Sharma"
+      }
+    ]
+  }
+}
