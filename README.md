@@ -192,6 +192,8 @@ Flagged files are **rejected and not published**. Test-data identifiers like `@f
 | 2026-12-02 | build | Plan: MXM / PT build plan (9 parts, batches B1–B5, 11 open questions) | [`build/2026-12-02-mxm-plan/`](build/2026-12-02-mxm-plan/) |
 | 2026-12-02 | build | Code review 3: integration 08ed1f4 (H1, M1–M2, L1–L9) | [`build/2026-12-02-review-3/`](build/2026-12-02-review-3/) |
 | 2026-12-02 | build | Code review 4: follow-up Batch 1+2 (M1–M2, L1–L4) | [`build/2026-12-02-review-4/`](build/2026-12-02-review-4/) |
+| 2026-12-02 | mockup | Part 10: before/after screenshots (clients dropdowns, outcome ticked/unticked, packages settings, plans tab) | [`mockup/2026-12-02-part10/`](mockup/2026-12-02-part10/) |
+| 2026-12-02 | mockup | Part 11: before/after screenshots (MXM Today, PT assessment, PT sessions policy, client app `/c`, trainer app `/t`) | [`mockup/2026-12-02-part11/`](mockup/2026-12-02-part11/) |
 
 ---
 
