@@ -182,6 +182,8 @@ Flagged files are **rejected and not published**. Test-data identifiers like `@f
 | 2026-12-01 | teammate | Batch 0: follow-up rules | [`teammate/2026-12-01-batch-0/`](teammate/2026-12-01-batch-0/) |
 | 2026-12-01 | design | UI audit: short roles, no-owner box, 1024 layout, danger hover (not merged) | [`design/2026-12-01-ui-audit-dec1/`](design/2026-12-01-ui-audit-dec1/) |
 | 2026-12-01 | mockup | Part 8: before/after screenshots (badges, follow-ups, log outcome, PT, no-owner, settings, staff handover, timeline) | [`mockup/2026-12-01-part8/`](mockup/2026-12-01-part8/) |
+| 2026-12-02 | design | Dropdowns audit: menu widths, search and placement | [`design/2026-12-02-dropdowns/`](design/2026-12-02-dropdowns/) |
+| 2026-12-02 | teammate | UI audit merge and tester bugs | [`teammate/2026-12-02-ui-audit-bugs/`](teammate/2026-12-02-ui-audit-bugs/) |
 
 ---
 

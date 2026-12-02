@@ -1,0 +1,107 @@
+screen	width	control	kind	options	menuW	inputW	place	problems
+leads	1280	Stage	native	6				
+leads	1280	Owner	searchselect	4	260	170	below	menu wider +90
+leads	1280	Source	searchselect	10	260	170	below	menu wider +90
+leads	1280	Branch	searchselect	4	260	170	below	menu wider +90
+leads	1024	Stage	native	6				
+leads	1024	Owner	searchselect	4	260	170	below	menu wider +90
+clients	1280	Status	native	6				
+clients	1280	Sales rep	searchselect	2	260	170	below	menu wider +90
+clients	1280	Branch	searchselect	4	260	170	below	menu wider +90
+clients	1024	Status	native	6				
+follow-ups	1280	Type	native	7				
+follow-ups	1280	Assigned to	searchselect	2	260	170	below	menu wider +90
+follow-ups	1024	Type	native	7				
+follow-ups	1024	Assigned to	searchselect	2	260	170	below	menu wider +90
+staff	1280	Status	native	3				
+staff	1280	Role	searchselect	11	260	170	below	menu wider +90
+staff	1024	Status	native	3				
+staff	1024	Role	searchselect	11	260	170	below	menu wider +90
+packages	1280	Status	native	3				
+packages	1024	Status	native	3				
+activity	1280	Type	native	3				
+activity	1024	Type	native	3				
+branches	1280	Region	searchselect	3	260	170	below	menu wider +90
+branches	1024	Region	searchselect	3	260	170	below	menu wider +90
+leads-more	1280	Stage	native	6				
+leads-more	1280	Temperature	native	4				
+leads-more	1280	Follow-up	native	5				
+leads-more	1280	Unassigned reason	native	3				
+leads-more	1280	Owner	searchselect	4	260	170	below	menu wider +90
+leads-more	1280	Source	searchselect	10	260	170	below	menu wider +90
+leads-more	1280	Branch	searchselect	4	260	170	below	menu wider +90
+leads-more	1280	Source	searchselect	10	260	192	below	menu wider +68
+leads-more	1280	Branch	searchselect	4	260	192	below	menu wider +68
+leads-more	1024	Stage	native	6				
+leads-more	1024	Temperature	native	4				
+leads-more	1024	Follow-up	native	5				
+leads-more	1024	Unassigned reason	native	3				
+leads-more	1024	Owner	searchselect	4	260	170	below	menu wider +90
+leads-more	1024	Source	searchselect	10	260	192	above	menu wider +68
+leads-more	1024	Branch	searchselect	4	260	192	below	menu wider +68
+clients-more	1280	Status	native	6				
+clients-more	1280	Pending item	native	4				
+clients-more	1280	Sales rep	searchselect	2	260	170	below	menu wider +90
+clients-more	1280	Branch	searchselect	4	260	170	below	menu wider +90
+clients-more	1280	Sales rep	searchselect	2	260	192	below	menu wider +68
+clients-more	1280	Branch	searchselect	4	260	192	below	menu wider +68
+clients-more	1280	Owner	searchselect	2	260	192	below	menu wider +68
+clients-more	1024	Status	native	6				
+clients-more	1024	Pending item	native	4				
+clients-more	1024	Sales rep	searchselect	2	260	192	above	menu wider +68
+clients-more	1024	Branch	searchselect	4	260	192	above	menu wider +68
+clients-more	1024	Owner	searchselect	2	260	192	above	menu wider +68
+new-lead	1280	Country code	native	1				
+new-lead	1280	Inquiry type 	native	7				
+new-lead	1280	Gender	native	4				
+new-lead	1280	Source 	searchselect	9	356	356	below	
+new-lead	1280	Owner 	searchselect	4	356	356	below	
+new-lead	1280	Branch 	searchselect	3	356	356	below	
+new-lead	1024	Country code	native	1				
+new-lead	1024	Inquiry type 	native	7				
+new-lead	1024	Gender	native	4				
+new-lead	1024	Source 	searchselect	9	356	356	below	
+new-lead	1024	Owner 	searchselect	4	356	356	below	
+new-lead	1024	Branch 	searchselect	3	356	356	below	
+change-owner	1280	Branch to pick from	searchselect	3	260	195	below	menu wider +65
+change-owner	1280	Staff member 	searchselect	4	285	285	below	
+change-owner	1024	Branch to pick from	searchselect	3	260	195	below	menu wider +65
+change-owner	1024	Staff member 	searchselect	4	285	285	below	
+composer-followup	1280	Branch to pick from	searchselect	3	226	226	below	
+composer-followup	1280	Assigned to	searchselect	5	330	330	above	
+composer-followup	1024	Branch to pick from	searchselect	3	260	260	below	
+composer-followup	1024	Assigned to	searchselect	5	382	382	above	
+move-branch	1280	New branch 	searchselect	2	488	488	below	
+move-branch	1280	Follow-up person 	searchselect	4	488	488	below	
+move-branch	1024	New branch 	searchselect	2	488	488	below	
+move-branch	1024	Follow-up person 	searchselect	4	488	488	below	
+lost	1280	Reason 	searchselect	10	488	488	below	
+lost	1024	Reason 	searchselect	10	488	488	below	
+lead-details	1280	Gender	native	4				
+lead-details	1280	Inquiry type 	native	7				
+lead-details	1280	Temperature 	native	3				
+lead-details	1280	Source 	searchselect	9	274	274	below	
+lead-details	1024	Gender	native	4				
+lead-details	1024	Inquiry type 	native	7				
+lead-details	1024	Temperature 	native	3				
+lead-details	1024	Source 	searchselect	9	317	317	below	
+client-details	1280	Gender	native	4				
+client-details	1280	Inquiry type 	native	7				
+client-details	1280	Source 	searchselect	9	274	274	below	
+client-details	1024	Gender	native	4				
+client-details	1024	Inquiry type 	native	7				
+client-details	1024	Source 	searchselect	9	317	317	below	
+pt-quote	1280	Package 	searchselect	0	488	488	below	
+pt-quote	1280	Branch to pick from	searchselect	3	260	195	below	menu wider +65
+pt-quote	1280	Trainer 	searchselect	0	285	285	below	
+pt-quote	1024	Package 	searchselect	0	488	488	below	
+pt-quote	1024	Branch to pick from	searchselect	3	260	195	below	menu wider +65
+pt-quote	1024	Trainer 	searchselect	0	285	285	below	
+collect-payment	1280	Method 	searchselect	4	260	155	below	menu wider +105
+collect-payment	1024	Method 	searchselect	4	238	238	below	
+staff-add	1280	Role 	searchselect	10	356	356	below	
+staff-add	1280	Trainer type	searchselect	4	356	356	below	
+staff-add	1024	Role 	searchselect	10	356	356	below	
+staff-add	1024	Trainer type	searchselect	4	356	356	below	
+package-add	1280	GST category 	searchselect	4	356	356	below	
+package-add	1024	GST category 	searchselect	4	356	356	below	
