@@ -189,6 +189,9 @@ Flagged files are **rejected and not published**. Test-data identifiers like `@f
 | 2026-12-02 | design | Clients list fit and Plans tab (not merged) | [`design/2026-12-02-clients-plans/`](design/2026-12-02-clients-plans/) |
 | 2026-12-02 | teammate | Follow-up types and outcomes, batches 1 + 2 | [`teammate/2026-12-02-followup-lists/`](teammate/2026-12-02-followup-lists/) |
 | 2026-12-02 | teammate | Review 3, Plans tab data, items and key fobs | [`teammate/2026-12-02-review3-plans-fob/`](teammate/2026-12-02-review3-plans-fob/) |
+| 2026-12-02 | build | Plan: MXM / PT build plan (9 parts, batches B1–B5, 11 open questions) | [`build/2026-12-02-mxm-plan/`](build/2026-12-02-mxm-plan/) |
+| 2026-12-02 | build | Code review 3: integration 08ed1f4 (H1, M1–M2, L1–L9) | [`build/2026-12-02-review-3/`](build/2026-12-02-review-3/) |
+| 2026-12-02 | build | Code review 4: follow-up Batch 1+2 (M1–M2, L1–L4) | [`build/2026-12-02-review-4/`](build/2026-12-02-review-4/) |
 
 ---
 
