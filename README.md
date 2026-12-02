@@ -186,6 +186,9 @@ Flagged files are **rejected and not published**. Test-data identifiers like `@f
 | 2026-12-02 | teammate | UI audit merge and tester bugs | [`teammate/2026-12-02-ui-audit-bugs/`](teammate/2026-12-02-ui-audit-bugs/) |
 | 2026-12-02 | teammate | design/dropdowns merge and tester bugs | [`teammate/2026-12-02-dropdowns-tester-bugs/`](teammate/2026-12-02-dropdowns-tester-bugs/) |
 | 2026-12-02 | mockup | Part 9: before/after screenshots (client card, clients list, no-owner lead, packages tab, staff list) | [`mockup/2026-12-02-part9/`](mockup/2026-12-02-part9/) |
+| 2026-12-02 | design | Clients list fit and Plans tab (not merged) | [`design/2026-12-02-clients-plans/`](design/2026-12-02-clients-plans/) |
+| 2026-12-02 | teammate | Follow-up types and outcomes, batches 1 + 2 | [`teammate/2026-12-02-followup-lists/`](teammate/2026-12-02-followup-lists/) |
+| 2026-12-02 | teammate | Review 3, Plans tab data, items and key fobs | [`teammate/2026-12-02-review3-plans-fob/`](teammate/2026-12-02-review3-plans-fob/) |
 
 ---
 
