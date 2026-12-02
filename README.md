@@ -178,6 +178,9 @@ Flagged files are **rejected and not published**. Test-data identifiers like `@f
 | 2026-12-01 | teammate | follow-up rules | [`teammate/2026-12-01-follow-up-rules/`](teammate/2026-12-01-follow-up-rules/) |
 | 2026-12-01 | teammate | BUILD review 2, Medium and Low items | [`teammate/2026-12-01-review-2-medium/`](teammate/2026-12-01-review-2-medium/) |
 | 2026-12-01 | teammate | Batch 2: DESIGN v2 merges, busy fix, follow-up decisions, M1, fresh-DB migrations, missing tests | [`teammate/2026-12-01-batch-2/`](teammate/2026-12-01-batch-2/) |
+| 2026-12-01 | teammate | Batch 3: FollowUpSale applied, payment duplicates, L3, L10, All-branches packages | [`teammate/2026-12-01-batch-3/`](teammate/2026-12-01-batch-3/) |
+| 2026-12-01 | teammate | Batch 0: follow-up rules | [`teammate/2026-12-01-batch-0/`](teammate/2026-12-01-batch-0/) |
+| 2026-12-01 | design | UI audit: short roles, no-owner box, 1024 layout, danger hover (not merged) | [`design/2026-12-01-ui-audit-dec1/`](design/2026-12-01-ui-audit-dec1/) |
 
 ---
 
