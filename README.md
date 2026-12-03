@@ -207,6 +207,9 @@ Flagged files are **rejected and not published**. Test-data identifiers like `@f
 | 2026-12-03 | build | Code review 7: integration 877edc7 — fob refunds, complimentary queue, sign-in lock, MXM B2 (H1–H2, M1–M10, L1–L7) | [`build/2026-12-03-review-7/`](build/2026-12-03-review-7/) |
 | 2026-12-03 | mockup | Part 13: Collections report screenshots (summary, cash drawer, entries, no-access) | [`mockup/2026-12-03-part13/`](mockup/2026-12-03-part13/) |
 | 2026-12-03 | hydrogen | Tester bugs 1: Follow-ups search binding + MXM assessment/quote refresh (`hydrogen/tester-bugs-1` @ `7d4aef1`) | [`hydrogen/2026-12-03-tester-bugs-1/`](hydrogen/2026-12-03-tester-bugs-1/) |
+| 2026-12-03 | teammate | Review 5 + review 6 fixes and MXM B2 merged to integration 877edc7 (fob refunds, complimentary ack, sign-in lock, PT trials) | [`teammate/2026-12-03-review5-review6-b2/`](teammate/2026-12-03-review5-review6-b2/) |
+| 2026-12-03 | teammate | MXM B3 + tester timeline bugs, merged to integration 6df911e | [`teammate/2026-12-03-mxm-b3/`](teammate/2026-12-03-mxm-b3/) |
+| 2026-12-03 | design | MXM B2: trainer availability, PT trial booking, trial day log, Today trials | [`design/2026-12-03-mxm-b2/`](design/2026-12-03-mxm-b2/) |
 
 ---
 
