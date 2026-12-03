@@ -197,6 +197,7 @@ Flagged files are **rejected and not published**. Test-data identifiers like `@f
 | 2026-12-02 | design | Clients list v2 and timeline (not merged) | [`design/2026-12-02-list-v2-timeline/`](design/2026-12-02-list-v2-timeline/) |
 | 2026-12-02 | design | Mockup parity (Part 11) (not merged) | [`design/2026-12-02-mockup-parity/`](design/2026-12-02-mockup-parity/) |
 | 2026-12-03 | teammate | Review 3 lows, review 4, timeline data, MXM B1 | [`teammate/2026-12-03-review4-mxm-b1/`](teammate/2026-12-03-review4-mxm-b1/) |
+| 2026-12-02 | build | Code review 5: integration 7c746bb — Plans data, items, stock, key fobs (H1, M1–M2, L1–L5) | [`build/2026-12-02-review-5/`](build/2026-12-02-review-5/) |
 
 ---
 
