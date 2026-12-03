@@ -210,6 +210,7 @@ Flagged files are **rejected and not published**. Test-data identifiers like `@f
 | 2026-12-03 | teammate | Review 5 + review 6 fixes and MXM B2 merged to integration 877edc7 (fob refunds, complimentary ack, sign-in lock, PT trials) | [`teammate/2026-12-03-review5-review6-b2/`](teammate/2026-12-03-review5-review6-b2/) |
 | 2026-12-03 | teammate | MXM B3 + tester timeline bugs, merged to integration 6df911e | [`teammate/2026-12-03-mxm-b3/`](teammate/2026-12-03-mxm-b3/) |
 | 2026-12-03 | design | MXM B2: trainer availability, PT trial booking, trial day log, Today trials | [`design/2026-12-03-mxm-b2/`](design/2026-12-03-mxm-b2/) |
+| 2026-12-03 | mockup | Part 14: before/after screenshots (clients CEO/MXM, collections entries/week) | [`mockup/2026-12-03-part14/`](mockup/2026-12-03-part14/) |
 
 ---
 
