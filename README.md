@@ -203,6 +203,7 @@ Flagged files are **rejected and not published**. Test-data identifiers like `@f
 | 2026-12-03 | mockup | Part 12: before/after screenshots (bill picker, CM/RM Today, plans cards) | [`mockup/2026-12-03-part12/`](mockup/2026-12-03-part12/) |
 | 2026-12-03 | hydrogen | Trial A: setup & code review of `597fb31` (H1–H2, M1–M3, L1–L4) | [`hydrogen/2026-12-03-trial-a/`](hydrogen/2026-12-03-trial-a/) |
 | 2026-12-03 | hydrogen | Trial B: client follow-up permission rules (`hydrogen/client-followup-rule` @ `e67c1b9`) | [`hydrogen/2026-12-03-trial-b/`](hydrogen/2026-12-03-trial-b/) |
+| 2026-12-03 | design | MXM B1: PT interest, quote cards, decline and no-sale (not merged) | [`design/2026-12-03-mxm-b1/`](design/2026-12-03-mxm-b1/) |
 
 ---
 
