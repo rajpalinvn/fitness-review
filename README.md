@@ -199,6 +199,7 @@ Flagged files are **rejected and not published**. Test-data identifiers like `@f
 | 2026-12-03 | teammate | Review 3 lows, review 4, timeline data, MXM B1 | [`teammate/2026-12-03-review4-mxm-b1/`](teammate/2026-12-03-review4-mxm-b1/) |
 | 2026-12-02 | build | Code review 5: integration 7c746bb — Plans data, items, stock, key fobs (H1, M1–M2, L1–L5) | [`build/2026-12-02-review-5/`](build/2026-12-02-review-5/) |
 | 2026-12-03 | build | Code review 6: integration 597fb31 — timeline roles, MXM B1, Lost rule, Used-by-app types (H1, M1–M4, L1–L5) | [`build/2026-12-03-review-6/`](build/2026-12-03-review-6/) |
+| 2026-12-03 | mockup | Part 12: before/after screenshots (bill picker, CM/RM Today, plans cards) | [`mockup/2026-12-03-part12/`](mockup/2026-12-03-part12/) |
 
 ---
 
