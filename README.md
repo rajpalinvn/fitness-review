@@ -18,6 +18,7 @@ All content is test / staging data only.
 | `teammate/` | DOCS Agent · Machine B | *(do not touch)* |
 | `tunnel/` | DOCS Agent · Machine B | *(do not touch)* |
 | `design/` | DOCS Agent · Machine B | *(do not touch)* |
+| `helium/` | DOCS Agent · Machine B | HELIUM agent reports |
 
 > **Rule:** Each agent only writes to its own folders. Never modify or delete another agent's folders or history.
 
@@ -213,6 +214,11 @@ Flagged files are **rejected and not published**. Test-data identifiers like `@f
 | 2026-12-03 | mockup | Part 14: before/after screenshots (clients CEO/MXM, collections entries/week) | [`mockup/2026-12-03-part14/`](mockup/2026-12-03-part14/) |
 | 2026-12-03 | hydrogen | Bugfix 1203 & Review 7 fixes (`hydrogen/bugfix-1203` @ `9937b85`) | [`hydrogen/2026-12-03-bugfix-1203/`](hydrogen/2026-12-03-bugfix-1203/) |
 | 2026-12-03 | hydrogen | PT session policy (`hydrogen/pt-session-policy` @ `e3bcbfd`) | [`hydrogen/2026-12-03-pt-session-policy/`](hydrogen/2026-12-03-pt-session-policy/) |
+| 2026-12-03 | teammate | Merge round: integration e7b3835 (key fob assignments, duplicate follow-up cleanup, trial ended early) | [`teammate/2026-12-03-merge-round/`](teammate/2026-12-03-merge-round/) |
+| 2026-12-03 | design | Clients sticky: fixed Name and Ends on columns, PT work filter (not merged) | [`design/2026-12-03-clients-sticky/`](design/2026-12-03-clients-sticky/) |
+| 2026-12-03 | helium | Query binding: full API list and query binding audit (no code change) | [`helium/2026-12-03-query-binding/`](helium/2026-12-03-query-binding/) |
+| 2026-12-03 | helium | FP actions: Follow-ups filter and tab count mismatch fix (`helium/fp-actions`) | [`helium/2026-12-03-fp-actions/`](helium/2026-12-03-fp-actions/) |
+| 2026-12-03 | helium | Client dummy login: test-only client sign-in and My membership (`helium/client-dummy-login`) | [`helium/2026-12-03-client-dummy-login/`](helium/2026-12-03-client-dummy-login/) |
 
 ---
 
