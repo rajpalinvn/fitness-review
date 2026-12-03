@@ -205,6 +205,7 @@ Flagged files are **rejected and not published**. Test-data identifiers like `@f
 | 2026-12-03 | hydrogen | Trial B: client follow-up permission rules (`hydrogen/client-followup-rule` @ `e67c1b9`) | [`hydrogen/2026-12-03-trial-b/`](hydrogen/2026-12-03-trial-b/) |
 | 2026-12-03 | design | MXM B1: PT interest, quote cards, decline and no-sale (not merged) | [`design/2026-12-03-mxm-b1/`](design/2026-12-03-mxm-b1/) |
 | 2026-12-03 | build | Code review 7: integration 877edc7 — fob refunds, complimentary queue, sign-in lock, MXM B2 (H1–H2, M1–M10, L1–L7) | [`build/2026-12-03-review-7/`](build/2026-12-03-review-7/) |
+| 2026-12-03 | mockup | Part 13: Collections report screenshots (summary, cash drawer, entries, no-access) | [`mockup/2026-12-03-part13/`](mockup/2026-12-03-part13/) |
 
 ---
 
