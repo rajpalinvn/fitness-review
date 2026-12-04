@@ -219,6 +219,8 @@ Flagged files are **rejected and not published**. Test-data identifiers like `@f
 | 2026-12-03 | helium | Query binding: full API list and query binding audit (no code change) | [`helium/2026-12-03-query-binding/`](helium/2026-12-03-query-binding/) |
 | 2026-12-03 | helium | FP actions: Follow-ups filter and tab count mismatch fix (`helium/fp-actions`) | [`helium/2026-12-03-fp-actions/`](helium/2026-12-03-fp-actions/) |
 | 2026-12-03 | helium | Client dummy login: test-only client sign-in and My membership (`helium/client-dummy-login`) | [`helium/2026-12-03-client-dummy-login/`](helium/2026-12-03-client-dummy-login/) |
+| 2026-12-03 | teammate | Night batch: integration e7b3835 to fa7d75b (merges, GST slabs, Collections report) | [`teammate/2026-12-03-night/`](teammate/2026-12-03-night/) |
+| 2026-12-03 | design | MXM B3: fitness form, trial day log states, assessment card and timeline (not merged) | [`design/2026-12-03-mxm-b3/`](design/2026-12-03-mxm-b3/) |
 
 ---
 
