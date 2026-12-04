@@ -223,6 +223,7 @@ Flagged files are **rejected and not published**. Test-data identifiers like `@f
 | 2026-12-03 | design | MXM B3: fitness form, trial day log states, assessment card and timeline (not merged) | [`design/2026-12-03-mxm-b3/`](design/2026-12-03-mxm-b3/) |
 | 2026-12-03 | build | Plans: Payout, Refund, Upgrade (draft for review, 18 open questions) | [`build/2026-12-03-plans/`](build/2026-12-03-plans/) |
 | 2026-12-03 | build | Code review 8: integration e7b3835 + `helium/client-dummy-login` (H1–H3, M1–M7, L1–L6, C-M1) | [`build/2026-12-03-review-8/`](build/2026-12-03-review-8/) |
+| 2026-12-03 | mockup | Part 15: GST 2.0 screenshots (bill, collections summary/entries, GST rates tab, items, packages, sales rules) | [`mockup/2026-12-03-part15/`](mockup/2026-12-03-part15/) |
 
 ---
 
