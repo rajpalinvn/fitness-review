@@ -225,6 +225,11 @@ Flagged files are **rejected and not published**. Test-data identifiers like `@f
 | 2026-12-03 | build | Code review 8: integration e7b3835 + `helium/client-dummy-login` (H1–H3, M1–M7, L1–L6, C-M1) | [`build/2026-12-03-review-8/`](build/2026-12-03-review-8/) |
 | 2026-12-03 | mockup | Part 15: GST 2.0 screenshots (bill, collections summary/entries, GST rates tab, items, packages, sales rules) | [`mockup/2026-12-03-part15/`](mockup/2026-12-03-part15/) |
 | 2026-12-03 | hydrogen | MXM B4 — PT sessions (`hydrogen/pt-sessions` @ `0975bf3`) | [`hydrogen/2026-12-03-pt-sessions/`](hydrogen/2026-12-03-pt-sessions/) |
+| 2026-12-03 | tunnel | Tester env night run on e7b3835: 4 of 4 fixed bugs re-tested, regression results | [`tunnel/2026-12-03-night/`](tunnel/2026-12-03-night/) |
+| 2026-12-04 | tunnel | Tester env day run on fa7d75b: client sign-in, GST bill, Collections report, regression | [`tunnel/2026-12-04-day/`](tunnel/2026-12-04-day/) |
+| 2026-12-04 | teammate | Day batch: PT sessions, trial not attended, trial day body values, client sign-in flag | [`teammate/2026-12-04-day/`](teammate/2026-12-04-day/) |
+| 2026-12-04 | design | GST + Collections: bill GST lines, GST rates, Collections summary and entries (not merged) | [`design/2026-12-04-gst-collections/`](design/2026-12-04-gst-collections/) |
+| 2026-12-04 | helium | GST 2.0 cleanup: drop tax categories and CRUD actions (migration not applied to shared DB) | [`helium/2026-12-04-gst-cleanup/`](helium/2026-12-04-gst-cleanup/) |
 
 ---
 
