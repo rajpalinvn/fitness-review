@@ -1,0 +1,19 @@
+Id,TenantId,Name,TaxCategoryId
+1,1,"Key fob",2
+2,2,"Key fob",6
+3,1,"TM Bottle Eo",2
+4,1,"TM Bottle Ep",2
+5,1,"TM Bottle Fc",2
+6,1,"TM Bottle Fd",2
+7,1,"TM Bottle H",2
+8,1,"TM Bottle M",2
+9,1,"TM Shaker Bottle 600 ml",NULL
+10,1,"TM Gym Towel",NULL
+11,1,"TM Lifting Gloves",NULL
+12,1,"TM Resistance Band Set",NULL
+13,1,"TM Skipping Rope",NULL
+14,1,"TM Yoga Mat 6 mm",NULL
+15,1,"TM Wrist Wraps",NULL
+16,1,"TM Whey Sachet 30 g",NULL
+17,1,"TM Gym Bag",NULL
+18,1,"TM Foam Roller",NULL

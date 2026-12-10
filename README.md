@@ -230,6 +230,24 @@ Flagged files are **rejected and not published**. Test-data identifiers like `@f
 | 2026-12-04 | teammate | Day batch: PT sessions, trial not attended, trial day body values, client sign-in flag | [`teammate/2026-12-04-day/`](teammate/2026-12-04-day/) |
 | 2026-12-04 | design | GST + Collections: bill GST lines, GST rates, Collections summary and entries (not merged) | [`design/2026-12-04-gst-collections/`](design/2026-12-04-gst-collections/) |
 | 2026-12-04 | helium | GST 2.0 cleanup: drop tax categories and CRUD actions (migration not applied to shared DB) | [`helium/2026-12-04-gst-cleanup/`](helium/2026-12-04-gst-cleanup/) |
+| 2026-12-04 | design | Sticky timeline and modern scrollbars | [`design/2026-12-04-sticky-scroll/`](design/2026-12-04-sticky-scroll/) |
+| 2026-12-04 | design | Trainer screens, client portal and Clients actions (phase 1) | [`design/2026-12-04-trainer-screens/`](design/2026-12-04-trainer-screens/) |
+| 2026-12-04 | helium | Performance fixes and indexes | [`helium/2026-12-04-performance/`](helium/2026-12-04-performance/) |
+| 2026-12-04 | helium | Security fixes (review 9) | [`helium/2026-12-04-security-fixes/`](helium/2026-12-04-security-fixes/) |
+| 2026-12-04 | teammate | Big round, with tax-category data kept before the drop and part 3 data fix | [`teammate/2026-12-04-big-round/`](teammate/2026-12-04-big-round/) |
+| 2026-12-04 | tunnel | Tester env pre-release check on 1cf0bf5 | [`tunnel/2026-12-04-pre-release/`](tunnel/2026-12-04-pre-release/) |
+| 2026-12-04 | teammate | Pre-release round | [`teammate/2026-12-04-pre-release/`](teammate/2026-12-04-pre-release/) |
+| 2026-12-07 | teammate | Shared DB fix: connection string moved out of user-secrets, undo and reapply scripts | [`teammate/2026-12-07-db-fix/`](teammate/2026-12-07-db-fix/) |
+| 2026-12-07 | teammate | Release 1 round | [`teammate/2026-12-07-release1/`](teammate/2026-12-07-release1/) |
+| 2026-12-08 | design | Trainer screens and client portal on tablet and desktop (release 1) | [`design/2026-12-08-trainer-client-desktop/`](design/2026-12-08-trainer-client-desktop/) |
+| 2026-12-08 | helium | Clients membership-only and PT clients CRM page | [`helium/2026-12-08-clients-pt-pages/`](helium/2026-12-08-clients-pt-pages/) |
+| 2026-12-08 | teammate | DESIGN merge and copy fix | [`teammate/2026-12-08-design-merge/`](teammate/2026-12-08-design-merge/) |
+| 2026-12-08 | teammate | HELIUM fast-track merge (demo) | [`teammate/2026-12-08-helium-fasttrack/`](teammate/2026-12-08-helium-fasttrack/) |
+| 2026-12-08 | teammate | Release 1 final round | [`teammate/2026-12-08-release1-final/`](teammate/2026-12-08-release1-final/) |
+| 2026-12-09 | helium | Performance merge, review 12 and flaky specs | [`helium/2026-12-09-performance/`](helium/2026-12-09-performance/) |
+| 2026-12-09 | teammate | Release 1 fixes (BUILD review 13) | [`teammate/2026-12-09-release1-fixes/`](teammate/2026-12-09-release1-fixes/) |
+| 2026-12-09 | teammate | Release 1 last fixes (BUILD review 14) | [`teammate/2026-12-09-release1-lastfixes/`](teammate/2026-12-09-release1-lastfixes/) |
+| 2026-12-09 | tunnel | Tester env release 1 full round on 8ed918a | [`tunnel/2026-12-09-release1-full/`](tunnel/2026-12-09-release1-full/) |
 
 ---
 
