@@ -284,6 +284,13 @@ Flagged files are **rejected and not published**. Test-data identifiers like `@f
 | 2026-12-11 | mockup | Part 26g: CEO & SE settings menu | [`mockup/2026-12-11-part26g/`](mockup/2026-12-11-part26g/) |
 | 2026-12-11 | mockup | Part 26h: assessment steps 1-5, history & past read-only tabs, timeline, assessments page | [`mockup/2026-12-11-part26h/`](mockup/2026-12-11-part26h/) |
 | 2026-12-14 | mockup | Part 26i: assessment form fit, assessments/PT clients next row, tasks person, Zoya history | [`mockup/2026-12-14-part26i/`](mockup/2026-12-14-part26i/) |
+| 2026-12-10 | teammate | Release 1 merge | [`teammate/2026-12-10-release1-merge/`](teammate/2026-12-10-release1-merge/) |
+| 2026-12-10 | teammate | Release 1 tag | [`teammate/2026-12-10-release1-tag/`](teammate/2026-12-10-release1-tag/) |
+| 2026-12-10 | tunnel | Release 1 final test: tester env on 0c7c14a | [`tunnel/2026-12-10-release1-final/`](tunnel/2026-12-10-release1-final/) |
+| 2026-12-11 | teammate | Release 1.1 hotfix (ICU): merge and tag | [`teammate/2026-12-11-release1.1-icu/`](teammate/2026-12-11-release1.1-icu/) |
+| 2026-12-11 | teammate | Release 2 base merges, with the performance indexes migration script | [`teammate/2026-12-11-release2-base/`](teammate/2026-12-11-release2-base/) |
+| 2026-12-14 | teammate | Release 2 email and R2 (stopped at step 5) | [`teammate/2026-12-14-release2-email/`](teammate/2026-12-14-release2-email/) |
+| 2026-12-14 | tunnel | Tester env on 8bab5cb: script update, full run and speed results | [`tunnel/2026-12-14-r2-base/`](tunnel/2026-12-14-r2-base/) |
 
 ---
 

@@ -1,0 +1,158 @@
+[
+ {
+  "who": "CEO",
+  "name": "Clients p1",
+  "url": "/api/v1/clients?Page=1&PageSize=25",
+  "ms": 43,
+  "runs": [
+   45,
+   43,
+   41,
+   42,
+   43
+  ],
+  "total": 394
+ },
+ {
+  "who": "CEO",
+  "name": "Clients p10",
+  "url": "/api/v1/clients?Page=10&PageSize=25",
+  "ms": 43,
+  "runs": [
+   52,
+   43,
+   43,
+   42,
+   43
+  ],
+  "total": 394
+ },
+ {
+  "who": "CEO",
+  "name": "Clients search name",
+  "url": "/api/v1/clients?Page=1&PageSize=25&Search=Sharma",
+  "ms": 42,
+  "runs": [
+   40,
+   43,
+   44,
+   42,
+   41
+  ],
+  "total": 1
+ },
+ {
+  "who": "CEO",
+  "name": "Clients search mobile",
+  "url": "/api/v1/clients?Page=1&PageSize=25&Search=98765",
+  "ms": 51,
+  "runs": [
+   48,
+   52,
+   51,
+   50,
+   51
+  ],
+  "total": 389
+ },
+ {
+  "who": "CEO",
+  "name": "Leads p1",
+  "url": "/api/v1/leads?Page=1&PageSize=25",
+  "ms": 28,
+  "runs": [
+   30,
+   31,
+   28,
+   28,
+   28
+  ],
+  "total": 971
+ },
+ {
+  "who": "CEO",
+  "name": "Leads p10",
+  "url": "/api/v1/leads?Page=10&PageSize=25",
+  "ms": 32,
+  "runs": [
+   32,
+   33,
+   32,
+   29,
+   29
+  ],
+  "total": 971
+ },
+ {
+  "who": "CEO",
+  "name": "Leads search name",
+  "url": "/api/v1/leads?Page=1&PageSize=25&Search=Kumar",
+  "ms": 33,
+  "runs": [
+   36,
+   34,
+   33,
+   32,
+   33
+  ],
+  "total": 15
+ },
+ {
+  "who": "Priya Sharma",
+  "name": "Clients p1 (CM)",
+  "url": "/api/v1/clients?Page=1&PageSize=25",
+  "ms": 57,
+  "runs": [
+   60,
+   57,
+   59,
+   55,
+   52
+  ],
+  "total": 367
+ },
+ {
+  "who": "Neha Verma",
+  "name": "Leads p1 (SE)",
+  "url": "/api/v1/leads?Page=1&PageSize=25",
+  "ms": 51,
+  "runs": [
+   49,
+   51,
+   56,
+   49,
+   53
+  ],
+  "total": 257
+ },
+ {
+  "who": "CEO",
+  "name": "UI /clients until rows show",
+  "ms": 1171,
+  "runs": [
+   1183,
+   1167,
+   1171
+  ]
+ },
+ {
+  "who": "CEO",
+  "name": "UI /leads until rows show",
+  "ms": 1139,
+  "runs": [
+   1180,
+   1139,
+   1135
+  ]
+ },
+ {
+  "who": "Neha Verma",
+  "name": "UI /leads until rows show",
+  "ms": 1163,
+  "runs": [
+   1180,
+   1163,
+   1151
+  ]
+ }
+]
