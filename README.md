@@ -248,6 +248,21 @@ Flagged files are **rejected and not published**. Test-data identifiers like `@f
 | 2026-12-09 | teammate | Release 1 fixes (BUILD review 13) | [`teammate/2026-12-09-release1-fixes/`](teammate/2026-12-09-release1-fixes/) |
 | 2026-12-09 | teammate | Release 1 last fixes (BUILD review 14) | [`teammate/2026-12-09-release1-lastfixes/`](teammate/2026-12-09-release1-lastfixes/) |
 | 2026-12-09 | tunnel | Tester env release 1 full round on 8ed918a | [`tunnel/2026-12-09-release1-full/`](tunnel/2026-12-09-release1-full/) |
+| 2026-12-04 | build | Clients page: cards, filters and counts (`9e930f0`) | [`build/2026-12-04-clients-filters/`](build/2026-12-04-clients-filters/) |
+| 2026-12-04 | build | Old gym data migration prep plan & perf study (`ce13e86`) | [`build/2026-12-04-migration-prep/`](build/2026-12-04-migration-prep/) |
+| 2026-12-04 | build | Code review 9: `hydrogen/pt-sessions` + night round `fa7d75b` | [`build/2026-12-04-review-9/`](build/2026-12-04-review-9/) |
+| 2026-12-04 | build | Code review 10: integration `394eda1` vs `fa7d75b` | [`build/2026-12-04-review-10/`](build/2026-12-04-review-10/) |
+| 2026-12-04 | build | Code review 11: release-1 candidate `1cf0bf5` vs `394eda1` | [`build/2026-12-04-review-11/`](build/2026-12-04-review-11/) |
+| 2026-12-04 | build | Code review 12: `helium/performance` (`ff68c25`, not merged) | [`build/2026-12-04-review-12/`](build/2026-12-04-review-12/) |
+| 2026-12-04 | build | FitnessLabs guide for testers & test checklist | [`build/2026-12-04-tester-guide/`](build/2026-12-04-tester-guide/) |
+| 2026-12-08 | build | Email to clients and leads: audit and design (`c5038b3`) | [`build/2026-12-08-email/`](build/2026-12-08-email/) |
+| 2026-12-09 | build | Release 2 build plan | [`build/2026-12-09-release2-plan/`](build/2026-12-09-release2-plan/) |
+| 2026-12-09 | build | Code review 13: release 1 (`a2f10a0`) & permission grid rows | [`build/2026-12-09-review-13/`](build/2026-12-09-review-13/) |
+| 2026-12-09 | build | Code review 14: teammate release-1 fixes (`a2f10a0..8ed918a`) | [`build/2026-12-09-review-14/`](build/2026-12-09-review-14/) |
+| 2026-12-09 | build | Code review 15: three branches from integration `4c23165` | [`build/2026-12-09-review-15/`](build/2026-12-09-review-15/) |
+| 2026-12-10 | build | Code review 16: re-check of `switch/release1-prep` (`9738ac9` -> `ce0bb0e`) | [`build/2026-12-10-review-16/`](build/2026-12-10-review-16/) |
+| 2026-12-11 | build | Code review 17: `origin/switch/r2-superadmin-today` (`2d4eb3b`) | [`build/2026-12-11-review-17/`](build/2026-12-11-review-17/) |
+| 2026-12-14 | build | Code review 18: `origin/vishal/email` (`4540d99`) | [`build/2026-12-14-review-18-email/`](build/2026-12-14-review-18-email/) |
 
 ---
 
