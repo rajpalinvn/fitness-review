@@ -265,6 +265,25 @@ Flagged files are **rejected and not published**. Test-data identifiers like `@f
 | 2026-12-14 | build | Code review 18: `origin/vishal/email` (`4540d99`) | [`build/2026-12-14-review-18-email/`](build/2026-12-14-review-18-email/) |
 | 2026-12-04 | hydrogen | Collections cash drawer & close day (`hydrogen/cash-drawer` @ `2797675`) | [`hydrogen/2026-12-04-cash-drawer/`](hydrogen/2026-12-04-cash-drawer/) |
 | 2026-12-09 | hydrogen | PT trial rename — Release 2 step 1 (`hydrogen/pt-trial-rename` @ `26d0769`) | [`hydrogen/2026-12-09-pt-trial-rename/`](hydrogen/2026-12-09-pt-trial-rename/) |
+| 2026-12-04 | mockup | Part 16: cash drawer, client/trainer views, collections finance, GST, PIN lock | [`mockup/2026-12-04-part16/`](mockup/2026-12-04-part16/) |
+| 2026-12-04 | mockup | Part 17: client & trainer portal responsive views (390/1024/1280) | [`mockup/2026-12-04-part17/`](mockup/2026-12-04-part17/) |
+| 2026-12-04 | mockup | Part 18: client trial PIN, Clients/PT clients CEO & MXM, error state, trainer views | [`mockup/2026-12-04-part18/`](mockup/2026-12-04-part18/) |
+| 2026-12-08 | mockup | Part 19: profile drawer states (due, paid trial, PT zero due) | [`mockup/2026-12-08-part19/`](mockup/2026-12-08-part19/) |
+| 2026-12-09 | mockup | Part 20: before/after settings, staff availability, cash drawer rollover, email-only profile | [`mockup/2026-12-09-part20/`](mockup/2026-12-09-part20/) |
+| 2026-12-09 | mockup | Part 21: before/after assessments, PT clients, settings general/onboarding/roles, Today | [`mockup/2026-12-09-part21/`](mockup/2026-12-09-part21/) |
+| 2026-12-09 | mockup | Part 22: before/after profile tabs, collections upgrade tag, upgrade flow steps 1-3 | [`mockup/2026-12-09-part22/`](mockup/2026-12-09-part22/) |
+| 2026-12-09 | mockup | Part 23: before/after cash drawer yesterday-not-counted, close shift, advanced general settings | [`mockup/2026-12-09-part23/`](mockup/2026-12-09-part23/) |
+| 2026-12-09 | mockup | Part 24: before/after upgrade receipt line, packages, client/trainer views | [`mockup/2026-12-09-part24/`](mockup/2026-12-09-part24/) |
+| 2026-12-09 | mockup | Part 25: before/after role profile drawers & MXM assessment steps 1-6 | [`mockup/2026-12-09-part25/`](mockup/2026-12-09-part25/) |
+| 2026-12-10 | mockup | Part 26: before/after profiles, corporate convert, display settings, assessments | [`mockup/2026-12-10-part26/`](mockup/2026-12-10-part26/) |
+| 2026-12-10 | mockup | Part 26b: before/after fob/payment/renew, docs tab & types, onboarding tasks, assessments | [`mockup/2026-12-10-part26b/`](mockup/2026-12-10-part26b/) |
+| 2026-12-11 | mockup | Part 26c: profiles, onboarding tasks, renew payment, display settings, assessments, RM/SE leads | [`mockup/2026-12-11-part26c/`](mockup/2026-12-11-part26c/) |
+| 2026-12-11 | mockup | Part 26d: CEO/CM/SE Today, Follow-ups and Tasks views | [`mockup/2026-12-11-part26d/`](mockup/2026-12-11-part26d/) |
+| 2026-12-11 | mockup | Part 26e: CM/SE follow-ups fixed & MXM assessment split view | [`mockup/2026-12-11-part26e/`](mockup/2026-12-11-part26e/) |
+| 2026-12-11 | mockup | Part 26f: client profile, renew payment, settings, CEO Today, CM tasks, assessment step 2 | [`mockup/2026-12-11-part26f/`](mockup/2026-12-11-part26f/) |
+| 2026-12-11 | mockup | Part 26g: CEO & SE settings menu | [`mockup/2026-12-11-part26g/`](mockup/2026-12-11-part26g/) |
+| 2026-12-11 | mockup | Part 26h: assessment steps 1-5, history & past read-only tabs, timeline, assessments page | [`mockup/2026-12-11-part26h/`](mockup/2026-12-11-part26h/) |
+| 2026-12-14 | mockup | Part 26i: assessment form fit, assessments/PT clients next row, tasks person, Zoya history | [`mockup/2026-12-14-part26i/`](mockup/2026-12-14-part26i/) |
 
 ---
 
