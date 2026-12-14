@@ -263,6 +263,8 @@ Flagged files are **rejected and not published**. Test-data identifiers like `@f
 | 2026-12-10 | build | Code review 16: re-check of `switch/release1-prep` (`9738ac9` -> `ce0bb0e`) | [`build/2026-12-10-review-16/`](build/2026-12-10-review-16/) |
 | 2026-12-11 | build | Code review 17: `origin/switch/r2-superadmin-today` (`2d4eb3b`) | [`build/2026-12-11-review-17/`](build/2026-12-11-review-17/) |
 | 2026-12-14 | build | Code review 18: `origin/vishal/email` (`4540d99`) | [`build/2026-12-14-review-18-email/`](build/2026-12-14-review-18-email/) |
+| 2026-12-04 | hydrogen | Collections cash drawer & close day (`hydrogen/cash-drawer` @ `2797675`) | [`hydrogen/2026-12-04-cash-drawer/`](hydrogen/2026-12-04-cash-drawer/) |
+| 2026-12-09 | hydrogen | PT trial rename — Release 2 step 1 (`hydrogen/pt-trial-rename` @ `26d0769`) | [`hydrogen/2026-12-09-pt-trial-rename/`](hydrogen/2026-12-09-pt-trial-rename/) |
 
 ---
 
